@@ -434,6 +434,9 @@
                             <a href="#" aria-label="Facebook">   
                                 <i class="ri-facebook-fill"></i>
                             </a>
+                            <a href="https://www.linkedin.com/company/harvest-guard-solutions" aria-label="LinkedIn">
+                                <i class="ri-linkedin-line"></i>
+                            </a>
                             <a href="#" aria-label="Instagram">
                                 <i class="ri-instagram-line"></i>
                             </a>
@@ -452,6 +455,7 @@
                     <!-- COLUMN 2: NEWSLETTER -->
                     <div class="footer-column newsletter">
                         <h3>NEWSLETTER</h3>
+                        <p >Subscribe to our newsletter for latest activities and updates.</p>
                         <form action="/subscribe" method="POST">
                             <div class="newsletter-form">
                                 <input type="text"
@@ -514,13 +518,20 @@
                 <div class="popup-card">
                     <i class="ri-mail-send-line popup-icon"></i>
                     <h3>Stay Updated</h3>
-                    <p>Subscribe to our newsletter to receive the latest news, activities and updates.</p>
+                    <p>Subscribe to our newsletter for latest activities and updates.</p>
                     <form action="/subscribe" method="POST">
-                        <input type="text" name="name" placeholder="Full Name" required>
-                        <input type="email" name="email" placeholder="Email Address" required>
-                        <button type="submit" class="subscribe-btn">
-                            Subscribe
-                        </button>
+                        <div class="newsletter-form">
+                            <input type="text"
+                                name="name"
+                                placeholder="Name">
+                            <input type="email"
+                                name="email"
+                                placeholder="Email"
+                                required>
+                            <button type="submit">
+                                <i class="ri-send-plane-fill"></i>
+                            </button>
+                        </div>
                     </form>
                 </div>
 

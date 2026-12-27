@@ -1882,3 +1882,7 @@ body {
         margin-bottom: 30px;
     }
 }
+
+.newsletter p {
+    color: var(--c-body);
+}
