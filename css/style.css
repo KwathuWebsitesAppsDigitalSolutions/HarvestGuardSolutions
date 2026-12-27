@@ -193,20 +193,49 @@ body {
     }
 }
 /*===================================== home ==========================================*/
+/* Home Slideshow */
 .home {
     display: flex;
     height: 100vh;
     min-height: 500px;
+
     background-image:
         linear-gradient(
             rgba(1, 84, 1, 0.4),
             rgba(1, 84, 1, 0.4)
         ),
         url("../Images/activities/4.png");
+
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
+
     color: var(--c-brand-orange);
+
+    animation: homeSlideshow 25s infinite;
+    transition: background-image 1s ease-in-out;
+}
+
+/* Slideshow animation */
+@keyframes homeSlideshow {
+
+    0%, 18% {
+        background-image:
+            linear-gradient(rgba(1, 84, 1, 0.4), rgba(1, 84, 1, 0.4)),
+            url("../Images/activities/88.png");
+    }
+
+    20%, 38% {
+        background-image:
+            linear-gradient(rgba(1, 84, 1, 0.4), rgba(1, 84, 1, 0.4)),
+            url("../Images/activities/33.png");
+    }
+
+    40%, 58% {
+        background-image:
+            linear-gradient(rgba(1, 84, 1, 0.4), rgba(1, 84, 1, 0.4)),
+            url("../Images/activities/222.png");
+    }
 }
 .home .max-width {
     margin: auto 0 auto 40px;
